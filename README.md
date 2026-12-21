@@ -1,6 +1,7 @@
 <!-- Profile Header -->
 <h1 align="center">👋 Hi, I'm Hossein Niknejad</h1>
-<h3 align="center">💻 Full-Stack Developer | Django • React • Next.js</h3>
+
+### UI/UX Designer & Art Director | Full-Stack Developer & Coder | Django • React • Next.js
 
 <p align="center">
   <a href="mailto:hosseinniknejad81@gmail.com"><img src="https://img.shields.io/badge/Email-hosseinniknejad81%40gmail.com-red?style=flat-square&logo=gmail"></a>
@@ -12,6 +13,7 @@
 
 ### 🧩 About Me
 
+- I bring UI/UX design, art direction and full-stack development together, designing and coding projects.
 - 🌍 Based in **Tehran, Iran** — open to **remote, international collaborations**   
 - 💬 Fluent in English (**IELTS 7**) — Former **English Teacher (6 years)**  
 - 🧠 Passionate about **AI, Gamification, and Scalable System Design**  
@@ -19,7 +21,23 @@
 
 ---
 
-### 🧠 Tech Stack
+### Selected Projects
+
+Anastasia Digital Experience — end-to-end branding and website.
+[Case study: ](https://drive.google.com/file/d/1akLYLmCTWB_OM9Xzdi7hTGf7CKXwXZfv/view?usp=drive_link)
+
+
+
+[Fadak Logistics website design — visual sample:](https://drive.google.com/file/d/1qC1uHbSKmGE2a_i2y622A53Hi8tQAUH4/view?usp=sharing)
+
+
+Portfolio: https://niknumb.com
+
+[More projects](https://drive.google.com/drive/folders/1hDZniEB_G2b_a_0uXFFpvwdp1lx_ZRWo)
+
+---
+
+### Tech Stack
 
 #### 🚀 Languages & Frameworks
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
